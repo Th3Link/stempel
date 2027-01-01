@@ -64,3 +64,7 @@ Für llama-server zum Beispiel als `mcp.json`, gestartet mit `--mcp-servers-conf
 ## Noch nicht unterstützt
 
 Kunden im Ausland mit Reverse Charge, Gutschriften und Stornos.
+
+## Lizenz
+
+[AGPL-3.0-only](LICENSE). Die Liberation-Schriften in `assets/` stehen unter ihrer [eigenen Lizenz](assets/LICENSE-LiberationSans).
