@@ -1,0 +1,26 @@
+# Gilt für alle Projekte. Kunde und Stundensatz stehen in der jeweiligen .zeit-Datei.
+
+[absender]
+name = "Erika Mustermann"
+strasse = "Musterstraße 1"
+plz = "10117"
+ort = "Berlin"
+land = "DE"
+telefon = "+49 30 1234567"
+email = "erika@example.com"
+kontakt = ""            # Ansprechpartner, falls anders als name
+ust_id = "DE111111125"             # ust_id oder steuernummer ist Pflicht
+steuernummer = ""
+iban = "DE02 1203 0000 0000 2020 51"
+bic = "BYLADEM1001"
+
+[kopf]
+# Bis zu 4 freie Zeilen unter dem Namen, z. B. ["Softwareentwicklung", "www.example.de"]
+zeilen = ["Softwareentwicklung & Beratung", "www.example.de"]
+# PNG oder JPG, oben rechts. Pfad relativ zu dieser Datei.
+logo = "logo.png"
+
+[rechnung]
+nummer = "RE-{jahr}-{nr}"   # {nr} zählt automatisch hoch
+zahlungsziel = 14           # Tage
+kleinunternehmer = false    # true = keine Umsatzsteuer (§ 19 UStG)

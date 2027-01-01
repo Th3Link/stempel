@@ -1,0 +1,14 @@
+projekt: Website-Relaunch
+stundensatz: 95,50
+[kunde]
+name: Hotel Beispiel GmbH
+strasse: Hotelstraße 15
+plz: 80333
+ort: München
+email: rechnung@hotel.example
+[zeiten]
+2026-11-30 09:00 - 10:00  November  [RE-2027-003]
+2026-12-01 09:00 - 12:20  Startseite  [RE-2027-001]
+2026-12-31 22:00 - 01:00  Umzug Server  [RE-2027-001]
+2027-01-01 15:25 - 15:50  Login bauen
+2027-01-01 16:05 - 16:05  Login bauen
